@@ -4,6 +4,8 @@ WhatsApp Conversion Redirect is designed to connect between Github, Netlify and 
 
 # Team & About us
 
+[Perak Ecommerce Website Designer](https://specflux.com) - Specflux Solution provide quality website design service especially in eCommerce and mobile app development.
+
 # Future development
 
 # Changelog
@@ -15,5 +17,4 @@ Special thanks to all for making this happen.
 * [Register/Sign Up Grab Driver](https://grab-signup.com.my)
 * [How to become Grab driver Malaysia](https://grab-malaysia.com.my)
 * [Kad Kahwin Murah](https://kaddansa.com)
-* [Perak Ecommerce Website Designer](https://specflux.com)
 
